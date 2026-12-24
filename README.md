@@ -1,16 +1,19 @@
-## Hi there 👋
+# Greetings, I'm FalconBoyer 🌿
 
-<!--
-**FalconBoyer/FalconBoyer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student. Probably debugging something.
 
-Here are some ideas to get you started:
+- 🧪 Exploring web performance
+- 🔨 Building a game prototype
+- 📚 Learning Julia and Scala
+- APIs
+- side projects
+- clean code
+- Loves trail running
+- Usually outside when the weather cooperates
+- Speaks Danish, Ukrainian & a bit of Russian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Have a good one!_
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
